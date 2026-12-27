@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "generated": "2026-12-27",
+  "mods": [
+    {
+      "id": "soulless.noshadows",
+      "name": "Soulless No Shadows",
+      "author": "Soulless",
+      "summary": "Turns off real-time shadows: all lights and the quality setting. Lighter on weak PCs and easier to see in dark rooms.",
+      "tags": [
+        "visual",
+        "performance"
+      ],
+      "speedrun_allowed": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.noshadows/1.0.0/SoullessNoShadows.dll",
+          "size": 26624,
+          "sha256": "8edc04ff0241a3c7fb9efe62e29c8361b924a14548475656885529401ace2b98",
+          "changelog": "First release"
+        }
+      ]
+    },
+    {
+      "id": "soulless.creakyfloors",
+      "name": "Soulless Creaky Floors",
+      "author": "Soulless",
+      "summary": "Outlines the creaky floorboards that are active on the current difficulty, only the ones you can see. F7 toggles.",
+      "tags": [
+        "helper",
+        "visual"
+      ],
+      "speedrun_allowed": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.creakyfloors/1.0.0/SoullessCreakyFloors.dll",
+          "size": 33792,
+          "sha256": "4225225ade696672ad83300c6f9e7f6455d162ea0555d3fa899171c637897ad0",
+          "changelog": "First release"
+        }
+      ]
+    },
+    {
+      "id": "coldware",
+      "name": "coldware",
+      "author": "coldware",
+      "summary": "Cheat menu for Granny Legacy: ESP, creaky floors, silent steps, deaf Granny and more. Menu: Insert.",
+      "tags": [
+        "cheat",
+        "menu"
+      ],
+      "speedrun_allowed": false,
+      "versions": [
+        {
+          "version": "0.4.0",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/coldware/0.4.0/coldware.dll",
+          "size": 1818112,
+          "sha256": "4d5186068d94d70c8ca255dcb5fec2f477404de65a0d17ffbb57c91a3ba94956",
+          "changelog": "First release"
+        }
+      ]
+    }
+  ]
+}
