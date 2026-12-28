@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T20:55",
+  "generated": "2026-12-28T20:15",
   "mods": [
     {
       "id": "soulless.noshadows",
@@ -37,6 +37,16 @@
       ],
       "speedrun_allowed": false,
       "versions": [
+        {
+          "version": "1.0.2",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.creakyfloors/1.0.2/SoullessCreakyFloors.dll",
+          "size": 52736,
+          "sha256": "010b25af7086abc20bb25372abbac122ff56cd6efdba4f25b5fc76596febf60b",
+          "changelog": "Draws zones even if the player camera is not found yet; report line in the log"
+        },
         {
           "version": "1.0.1",
           "game": [
@@ -83,6 +93,30 @@
         }
       ],
       "summary_ru": "Чит-меню для Granny Legacy: ESP, скрипучие полы, тихие шаги, глухая Granny и другое. Меню: Insert."
+    },
+    {
+      "id": "soulless.noparticles",
+      "name": "Soulless No Particles",
+      "author": "Soulless",
+      "summary": "Removes blood on screen after Granny catches you, rainbow skin glow and every particle effect.",
+      "tags": [
+        "visual",
+        "performance"
+      ],
+      "speedrun_allowed": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.noparticles/1.0.0/SoullessNoParticles.dll",
+          "size": 46080,
+          "sha256": "ded065bc039096619909e8b96522be272a94457555bfafae3ba5b8e73d1f20d6",
+          "changelog": "First release"
+        }
+      ],
+      "summary_ru": "Убирает кровь на экране после поимки бабкой, свечение радужных скинов и все партиклы."
     }
   ]
 }
