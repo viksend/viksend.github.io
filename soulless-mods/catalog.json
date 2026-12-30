@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T18:20",
+  "generated": "2026-12-30T18:35",
   "mods": [
     {
       "id": "soulless.noshadows",
@@ -37,6 +37,16 @@
       ],
       "speedrun_allowed": false,
       "versions": [
+        {
+          "version": "1.0.4",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.creakyfloors/1.0.4/SoullessCreakyFloors.dll",
+          "size": 60416,
+          "sha256": "0f3212132428c37430fa032e4b572d3e9adf392ab8bcb5f3b05f57432e07091e",
+          "changelog": "Status label removed; short ON/OFF toast on F7"
+        },
         {
           "version": "1.0.3",
           "game": [
