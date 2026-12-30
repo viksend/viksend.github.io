@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T20:15",
+  "generated": "2026-12-30T15:50",
   "mods": [
     {
       "id": "soulless.noshadows",
@@ -37,6 +37,16 @@
       ],
       "speedrun_allowed": false,
       "versions": [
+        {
+          "version": "1.0.3",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.creakyfloors/1.0.3/SoullessCreakyFloors.dll",
+          "size": 61440,
+          "sha256": "596e61a2643468e1e7f7bc42dcb822ad01dca312997b6e1224e8c7d9c385a771",
+          "changelog": "Status label with zone count, detailed [creaky] log, zone diagnostics"
+        },
         {
           "version": "1.0.2",
           "game": [
