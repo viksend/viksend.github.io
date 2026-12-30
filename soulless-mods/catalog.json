@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T15:50",
+  "generated": "2026-12-30T18:20",
   "mods": [
     {
       "id": "soulless.noshadows",
@@ -127,6 +127,30 @@
         }
       ],
       "summary_ru": "Убирает кровь на экране после поимки бабкой, свечение радужных скинов и все партиклы."
+    },
+    {
+      "id": "soulless.chasesound",
+      "name": "Soulless Custom Chase Sound",
+      "author": "Soulless",
+      "summary": "Replaces the chase music with your own file. Put a .wav into <game>\\UserData\\Soulless\\ChaseSound\\.",
+      "tags": [
+        "audio",
+        "fun"
+      ],
+      "speedrun_allowed": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "game": [
+            "1.9.2"
+          ],
+          "url": "mods/soulless.chasesound/1.0.0/SoullessChaseSound.dll",
+          "size": 57344,
+          "sha256": "c03719e198e84e0ed841e9b4bcc0f4cddea1055f954c39b4c7580cc50cbfa9ab",
+          "changelog": "First release"
+        }
+      ],
+      "summary_ru": "Меняет музыку погони на твой файл. Положи .wav в <папка игры>\\UserData\\Soulless\\ChaseSound\\."
     }
   ]
 }
